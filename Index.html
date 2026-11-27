@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Social Links | プロフィール＆SNSリンク集</title>
+    <title>ロブ鉄界隈の一般人</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Inter & Noto Sans JP -->
@@ -54,75 +54,37 @@
     <!-- メインコンテナ -->
     <div class="relative z-10 max-w-lg mx-auto px-4 py-8 sm:py-12 flex flex-col min-h-screen">
         
-        <!-- トップアクションバー (シェアボタン & テーマ切替) -->
-        <header class="flex justify-between items-center mb-6 animate-fade-in-up">
-            <button id="shareBtn" aria-label="URLをコピー" class="flex items-center gap-2 px-3.5 py-2 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 shadow-sm hover:shadow transition-all text-sm font-medium text-slate-700 dark:text-slate-300 active:scale-95">
-                <i class="fa-solid fa-arrow-up-from-bracket text-indigo-500"></i>
-                <span>シェア</span>
-            </button>
-
-            <div class="flex items-center gap-2">
-                <button id="qrBtn" aria-label="QRコードを表示" class="w-10 h-10 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 shadow-sm hover:shadow flex items-center justify-center transition-all text-slate-700 dark:text-slate-300 active:scale-95">
-                    <i class="fa-solid fa-qrcode"></i>
-                </button>
-                <button id="themeToggle" aria-label="ダークモード切り替え" class="w-10 h-10 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 shadow-sm hover:shadow flex items-center justify-center transition-all text-slate-700 dark:text-slate-300 active:scale-95">
-                    <i id="themeIcon" class="fa-solid fa-moon"></i>
-                </button>
-            </div>
-        </header>
-
         <!-- プロフィールセクション -->
         <section class="text-center mb-8 animate-fade-in-up" style="animation-delay: 0.1s;">
             <div class="relative inline-block mb-4 group">
                 <div class="absolute -inset-1 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 rounded-full blur opacity-75 group-hover:opacity-100 transition duration-500"></div>
                 <img 
-                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=256&q=80" 
+                    id="profileAvatar"
+                    src="https://yt3.googleusercontent.com/PcNO4N9Jd5i-wZBMb1vCYtdhBdOJlRu4ck0B6zMf9PB2x-qVrYIQzelX8S-QTEoV2p5TooE6mw=s160-c-k-c0x00ffffff-no-rj" 
                     onerror="this.onerror=null; this.src='https://placehold.co/256x256/6366f1/ffffff?text=Avatar';"
                     alt="プロフィール画像" 
                     class="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full object-cover border-4 border-white dark:border-slate-900 shadow-md mx-auto"
                 >
-                <span class="absolute bottom-1 right-1 w-5 h-5 bg-emerald-500 border-2 border-white dark:border-slate-900 rounded-full" title="オンライン"></span>
             </div>
 
-            <h1 class="text-2xl sm:text-3xl font-bold tracking-tight mb-1 flex items-center justify-center gap-1.5">
-                <span>Haruka Tanaka</span>
-                <i class="fa-solid fa-circle-check text-sky-500 text-lg" title="認証済みアカウント"></i>
+            <h1 class="text-2xl sm:text-3xl font-bold tracking-tight mb-3 flex items-center justify-center">
+                <span>ロブ鉄界隈の一般人</span>
             </h1>
-            <p class="text-sm font-medium text-indigo-600 dark:text-indigo-400 mb-3">@haruka_creative</p>
             
             <p class="text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-md mx-auto leading-relaxed px-2">
-                UI/UXデザイナー・フロントエンド開発者。<br>
-                日々のデザイン制作やガジェットレビュー、暮らしの記録を発信しています✨ お仕事のご依頼はDMまたはメールまで！
+                Roblox鉄道界隈で活動している人です。<br>
+                いろんなとこにいると思います。
             </p>
         </section>
 
-        <!-- クイックアイコンバー (主要SNSへのショートカット) -->
-        <section class="flex justify-center gap-4 mb-8 animate-fade-in-up" style="animation-delay: 0.2s;">
-            <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" class="w-11 h-11 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 flex items-center justify-center text-slate-800 dark:text-white hover:-translate-y-1 hover:shadow-md transition-all">
-                <i class="fa-brands fa-x-twitter text-lg"></i>
-            </a>
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-11 h-11 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 flex items-center justify-center text-pink-600 dark:text-pink-400 hover:-translate-y-1 hover:shadow-md transition-all">
-                <i class="fa-brands fa-instagram text-xl"></i>
-            </a>
-            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="w-11 h-11 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 flex items-center justify-center text-red-600 dark:text-red-500 hover:-translate-y-1 hover:shadow-md transition-all">
-                <i class="fa-brands fa-youtube text-xl"></i>
-            </a>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="w-11 h-11 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 flex items-center justify-center text-slate-800 dark:text-slate-200 hover:-translate-y-1 hover:shadow-md transition-all">
-                <i class="fa-brands fa-github text-xl"></i>
-            </a>
-            <a href="mailto:hello@example.com" aria-label="Email" class="w-11 h-11 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border border-slate-200/80 dark:border-slate-800/80 flex items-center justify-center text-indigo-600 dark:text-indigo-400 hover:-translate-y-1 hover:shadow-md transition-all">
-                <i class="fa-regular fa-envelope text-lg"></i>
-            </a>
-        </section>
-
         <!-- SNSリンクカード一覧 -->
-        <main id="linksContainer" class="space-y-3.5 flex-grow animate-fade-in-up" style="animation-delay: 0.3s;">
+        <main id="linksContainer" class="space-y-3.5 flex-grow animate-fade-in-up" style="animation-delay: 0.2s;">
             <!-- JavaScriptで動的にリンクカードを生成します -->
         </main>
 
         <!-- フッター -->
         <footer class="mt-12 text-center text-xs text-slate-500 dark:text-slate-500 pb-4">
-            <p>&copy; 2026 Haruka Tanaka. All rights reserved.</p>
+            <p>&copy; 2026 ロブ鉄界隈の一般人</p>
         </footer>
     </div>
 
@@ -155,71 +117,59 @@
     <!-- JavaScript ロジック -->
     <script>
         /**
-         * SNSリンクのデータ定義
-         * ここを編集することで簡単にリンクの追加・変更が可能です
+         * ==========================================
+         * 【1】プロフィールアイコン画像の直リンク設定
+         * ==========================================
+         * 下記の "" の中にプロフィールアイコン画像の直リンクURLを入力してください
+         */
+        const PROFILE_ICON_URL = "https://yt3.googleusercontent.com/PcNO4N9Jd5i-wZBMb1vCYtdhBdOJlRu4ck0B6zMf9PB2x-qVrYIQzelX8S-QTEoV2p5TooE6mw=s160-c-k-c0x00ffffff-no-rj";
+
+        /**
+         * ==========================================
+         * 【2】SNSロゴとリンクURLの設定欄
+         * ==========================================
+         * ・url      : SNSページのリンクURLを入力
+         * ・logoUrl  : SNSロゴ画像の直リンクURLを入力（空欄 "" の場合は下の icon が表示されます）
+         * ・icon     : logoUrl が空欄のときに使われるアイコンクラス
          */
         const socialLinks = [
             {
-                title: "X (旧Twitter)",
-                subtitle: "日々のつぶやき・デザインTipsを更新中",
-                url: "https://x.com",
-                icon: "fa-brands fa-x-twitter",
-                iconBg: "bg-slate-900 dark:bg-white",
-                iconColor: "text-white dark:text-slate-900",
-                featured: false
-            },
-            {
-                title: "Instagram",
-                subtitle: "デスクツアー・カフェ巡り・日常の写真",
-                url: "https://instagram.com",
-                icon: "fa-brands fa-instagram",
-                iconBg: "bg-gradient-to-tr from-amber-500 via-pink-500 to-purple-600",
-                iconColor: "text-white",
-                featured: true,
-                badge: "人気"
-            },
-            {
-                title: "YouTube チャンネル",
-                subtitle: "ガジェットレビュー＆Vlogを毎週金曜日に投稿",
-                url: "https://youtube.com",
+                title: "YouTube",
+                subtitle: "ロブ鉄動画など色々投稿！",
+                url: "https://youtube.com/channel/UC9F7nWbxw6SYws3SL9ve5Zw?si=IcHSH2j5Dldd71yC",
+                logoUrl: "https://www.gstatic.com/marketing-cms/assets/images/96/ff/14b02dc0467e8875e062e9565cbd/external-icon-core-1.png=n-w1860-h1047-fcrop64=1,00000000ffffffff-rw", // ← ここにYouTubeロゴ画像の直リンクURLを入力可能
                 icon: "fa-brands fa-youtube",
                 iconBg: "bg-red-600",
                 iconColor: "text-white",
                 featured: false
             },
             {
-                title: "TikTok",
-                subtitle: "1分でわかる便利アプリ＆時短テクニック",
-                url: "https://tiktok.com",
-                icon: "fa-brands fa-tiktok",
-                iconBg: "bg-slate-900 dark:bg-slate-800",
-                iconColor: "text-cyan-400",
+                title: "𝕏",
+                subtitle: "日々のつぶやき、画像のみの投稿など",
+                url: "https://x.com/ringo111152",
+                logoUrl: "https://www.itmedia.co.jp/news/article/image/2307/24/1230724139/717688/728", // ← ここに𝕏ロゴ画像の直リンクURLを入力可能
+                icon: "fa-brands fa-x-twitter",
+                iconBg: "bg-slate-900 dark:bg-white",
+                iconColor: "text-white dark:text-slate-900",
                 featured: false
             },
             {
-                title: "note / ブログ",
-                subtitle: "フリーランスデザイナーの働き方とエッセイ",
-                url: "https://note.com",
+                title: "ニコニコ",
+                subtitle: "ライブ配信メイン！",
+                url: "https://www.nicovideo.jp/my",
+                logoUrl: "https://yt3.googleusercontent.com/siORzZU75Yw6GmUDN_l7G_Q-a_2KOBddd4A9phqbjlUG2IPWloWCqlaFkdN-zKL0FWxjD4szZw=s900-c-k-c0x00ffffff-no-rj", // ← ここにニコニコロゴ画像の直リンクURLを入力可能
+                icon: "fa-solid fa-tv",
+                iconBg: "bg-zinc-800",
+                iconColor: "text-white",
+                featured: false
+            },
+            {
+                title: "note",
+                subtitle: "趣味やロブロックススタジオ記事を投稿！",
+                url: "https://note.com/ringo111152",
+                logoUrl: "https://www.fashionsnap.com/article/images/2022/12/note-newlogo-20221220-1.jpg", // ← ここにnoteロゴ画像の直リンクURLを入力可能
                 icon: "fa-solid fa-pen-nib",
                 iconBg: "bg-emerald-500",
-                iconColor: "text-white",
-                featured: false
-            },
-            {
-                title: "GitHub",
-                subtitle: "個人開発のポートフォリオ・OSSコード",
-                url: "https://github.com",
-                icon: "fa-brands fa-github",
-                iconBg: "bg-slate-800 dark:bg-slate-700",
-                iconColor: "text-white",
-                featured: false
-            },
-            {
-                title: "LINE 公式アカウント",
-                subtitle: "お仕事のご相談・限定クーポンの配信",
-                url: "https://line.me",
-                icon: "fa-brands fa-line",
-                iconBg: "bg-[#06C755]",
                 iconColor: "text-white",
                 featured: false
             }
@@ -227,10 +177,21 @@
 
         // DOMの読み込み完了後に実行
         document.addEventListener('DOMContentLoaded', () => {
+            initProfileAvatar();
             renderLinks();
             initTheme();
             initEventListeners();
         });
+
+        /**
+         * コード内で設定されたプロフィールアイコン直リンクを反映する関数
+         */
+        function initProfileAvatar() {
+            const avatarImg = document.getElementById('profileAvatar');
+            if (avatarImg && PROFILE_ICON_URL) {
+                avatarImg.src = PROFILE_ICON_URL;
+            }
+        }
 
         /**
          * リンクカードをDOMに描画する関数
@@ -246,9 +207,12 @@
                    class="group relative flex items-center p-3.5 sm:p-4 rounded-2xl bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border ${link.featured ? 'border-indigo-300 dark:border-indigo-500/50 ring-2 ring-indigo-500/10' : 'border-slate-200/80 dark:border-slate-800/80'} shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-[0.98] transition-all duration-200"
                    style="animation-delay: ${0.1 * index}s">
                     
-                    <!-- アイコン -->
-                    <div class="w-12 h-12 rounded-xl ${link.iconBg} ${link.iconColor} flex items-center justify-center shrink-0 shadow-sm group-hover:rotate-3 transition-transform">
-                        <i class="${link.icon} text-xl"></i>
+                    <!-- アイコン / ロゴ画像 -->
+                    <div class="w-12 h-12 rounded-xl ${link.logoUrl ? 'bg-white dark:bg-slate-800 overflow-hidden' : `${link.iconBg} ${link.iconColor}`} flex items-center justify-center shrink-0 shadow-sm group-hover:rotate-3 transition-transform">
+                        ${link.logoUrl 
+                            ? `<img src="${link.logoUrl}" onerror="this.onerror=null; this.src='https://placehold.co/96x96/6366f1/ffffff?text=Logo';" alt="${link.title}" class="w-full h-full object-cover">`
+                            : `<i class="${link.icon} text-xl"></i>`
+                        }
                     </div>
 
                     <!-- テキスト情報 -->
@@ -277,17 +241,14 @@
          */
         function initTheme() {
             const html = document.documentElement;
-            const themeIcon = document.getElementById('themeIcon');
             
             // 保存された設定が 'dark' の場合のみダークモードにし、それ以外（標準）はライトモードにする
             const savedTheme = localStorage.getItem('theme');
 
             if (savedTheme === 'dark') {
                 html.classList.add('dark');
-                themeIcon.classList.replace('fa-moon', 'fa-sun');
             } else {
                 html.classList.remove('dark');
-                themeIcon.classList.replace('fa-sun', 'fa-moon');
             }
         }
 
@@ -295,57 +256,19 @@
          * 各種イベントリスナーの設定
          */
         function initEventListeners() {
-            // テーマ切り替えボタン
-            const themeToggle = document.getElementById('themeToggle');
-            themeToggle.addEventListener('click', () => {
-                const html = document.documentElement;
-                const themeIcon = document.getElementById('themeIcon');
-                
-                if (html.classList.contains('dark')) {
-                    html.classList.remove('dark');
-                    localStorage.setItem('theme', 'light');
-                    themeIcon.classList.replace('fa-sun', 'fa-moon');
-                } else {
-                    html.classList.add('dark');
-                    localStorage.setItem('theme', 'dark');
-                    themeIcon.classList.replace('fa-moon', 'fa-sun');
-                }
-            });
-
-            // シェア（URLコピー）ボタン
-            const shareBtn = document.getElementById('shareBtn');
-            shareBtn.addEventListener('click', () => {
-                copyCurrentUrl();
-            });
-
             // モーダル内のコピーボタン
             const copyUrlFromModal = document.getElementById('copyUrlFromModal');
-            copyUrlFromModal.addEventListener('click', () => {
-                copyCurrentUrl();
-                closeModal();
-            });
+            if (copyUrlFromModal) {
+                copyUrlFromModal.addEventListener('click', () => {
+                    copyCurrentUrl();
+                    closeModal();
+                });
+            }
 
             // QRコードモーダル開閉
-            const qrBtn = document.getElementById('qrBtn');
             const qrModal = document.getElementById('qrModal');
             const qrModalContent = document.getElementById('qrModalContent');
             const closeQrModal = document.getElementById('closeQrModal');
-            const qrImage = document.getElementById('qrImage');
-
-            qrBtn.addEventListener('click', () => {
-                // 現在のURLに合わせたQRコードを生成
-                const currentUrl = encodeURIComponent(window.location.href);
-                qrImage.src = `https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=${currentUrl}`;
-                
-                qrModal.classList.remove('hidden');
-                qrModal.classList.add('flex');
-                // アニメーション用に少し遅延させる
-                setTimeout(() => {
-                    qrModal.classList.remove('opacity-0');
-                    qrModalContent.classList.remove('scale-95');
-                    qrModalContent.classList.add('scale-100');
-                }, 10);
-            });
 
             const closeModal = () => {
                 qrModal.classList.add('opacity-0');
@@ -357,10 +280,12 @@
                 }, 300);
             };
 
-            closeQrModal.addEventListener('click', closeModal);
-            qrModal.addEventListener('click', (e) => {
-                if (e.target === qrModal) closeModal();
-            });
+            if (closeQrModal) closeQrModal.addEventListener('click', closeModal);
+            if (qrModal) {
+                qrModal.addEventListener('click', (e) => {
+                    if (e.target === qrModal) closeModal();
+                });
+            }
         }
 
         /**
